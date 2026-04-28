@@ -1,0 +1,43 @@
+# Données brutes — ne jamais committer
+data/raw/
+data/processed/*.csv
+data/processed/*.parquet
+
+# Credentials Google Cloud
+*.json
+service_account*.json
+gcloud_credentials*.json
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environnement virtuel
+venv/
+env/
+.venv/
+.env/
+
+# Modèles lourds (>100MB)
+models/*.pt
+models/*.bin
+models/*.h5
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
